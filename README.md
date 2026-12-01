@@ -16,7 +16,7 @@
 
 ## 🎧 Pulse
 
-A fast, native music player for Windows, written in Rust. It's built to stay out of your way: in my own measurements it sits around **0.1–1.1% CPU and ~250–300 MB RAM** while playing, versus 0.5–6% CPU and 400+ MB for Spotify on the same PC.
+A fast, native music player for Windows, written in Rust. It's built to stay out of your way: in my own measurements it sits around **0.1–1.1% CPU and ~10–190 MB RAM** while playing, versus 0.5–10% CPU and 400+ MB for Spotify on the same PC.
 
 - **[Download the latest release](https://github.com/mercy123xz/Pulse/releases/latest)**
 - [Website](https://mercy123xz.github.io/Pulse)
